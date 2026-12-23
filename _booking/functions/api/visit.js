@@ -30,6 +30,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   // X-Visit-Debug (= the salt) makes each step report back; only the box knows the salt.
   const dbg = !!env.VISIT_SALT && request.headers.get('X-Visit-Debug') === env.VISIT_SALT;
   const done = (why) => dbg ? new Response('STOP ' + why, { status: 200 }) : new Response(null, { status: 204, headers: headers(request) });
+  if (/(?:^|;\s*)automait_me=1(?:;|$)/.test(request.headers.get('Cookie') || '')) return done('ours');   // Adam's own browser, marked at /api/me
   if (!env.VISIT_TOPIC || !env.VISIT_SALT) return done('secrets');
   let b;
   try { b = JSON.parse((await request.text()).slice(0, 2000)); } catch (e) { return done('parse ' + e); }
