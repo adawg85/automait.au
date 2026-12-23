@@ -95,7 +95,7 @@ def page(slug, current, title, desc, og_title, name, body, ld_more=()):
 
 # ───────────────────────── /trades/ ─────────────────────────
 TRADES_FAQ = [
-    ("How much does it cost?", "Websites start from A$500, including setup and connecting your domain. The AI enquiry responder starts from A$249, booking and follow-up from A$349 and the review engine from A$149. They're one-off prices. Your written, fixed quote names the outcome and the price, and you see it before you pay anything."),
+    ("How much does it cost?", "Websites start from A$500 for the build, including the main changes in the first month. Your domain is separate. The AI enquiry responder starts from A$249, booking and follow-up from A$349 and the review engine from A$149. They're one-off prices. If you'd like your website looked after once it's live, that's optional and costs A$50 to A$200 a month, depending on the site. Your written, fixed quote names the outcome and the price, and you see it before you pay anything."),
     ("Are there ongoing costs?", "Our prices are one-off and there's no lock-in contract. Some features rely on third-party tools like SMS, booking or AI services, which charge their own fees that you pay directly. The quote lists each one up front."),
     ("Do I need new software?", "Usually not. We start from the tools you already use. If a feature needs something new, the quote names it and what it costs before you decide."),
     ("Will my customers know a reply is automatic?", "We recommend telling them. Replies are written in your business's voice, and hot leads still come straight to you."),
@@ -176,7 +176,7 @@ trades_body = f'''<section class="phero dark r4-hero" aria-labelledby="h1">
       {svc("01", "AI enquiry responder", "A$249", "one-off setup", "New enquiries get an instant reply written in your voice, so nobody's left waiting until you're off the tools.", ["Instant replies to new enquiries", "Written in your business's voice", "Hot leads passed straight to you"], hot=True)}
       {svc("02", "Booking and follow-up", "A$349", "one-off setup", "Customers book online into the calendar you already use, reminders go out on their own, and the quotes you've sent get followed up.", ["Online booking linked to your calendar", "Booking reminders", "Quote follow-ups"])}
       {svc("03", "Review engine", "A$149", "one-off setup", "Happy customers get asked for a Google review once the job's done. You don't have to remember to ask.", ["Google review requests for happy customers"])}
-      {svc("04", "Website", "A$500", "one-off", "Customers can see what you do and where you work before they ring.", ["Setup included", "Your domain connected"])}
+      {svc("04", "Website", "A$500", "one-off", "Customers can see what you do and where you work before they ring.", ["Main changes in the first month", "Then it's yours. Domain is separate"])}
     </div>
     <p class="notice">Some features rely on third-party tools, for example SMS, booking or AI services, and they charge their own fees that you pay directly. Your quote lists every cost up front.</p>
     <div class="cta-row"><a class="btn btn-go" href="{CHAT}">Book a free chat</a></div>

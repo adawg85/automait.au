@@ -17,7 +17,7 @@
 - [AI Operator Pack](https://automait.au/skills/): A$39. Eight SKILL.md files for Hermes Agent or Claude Code.
 
 ## Setup services for trades (fixed written quote)
-- Website: from A$500 one-off, including setup and connecting your domain
+- Website: from A$500 one-off for the build, including the main changes in the first month. The domain is separate. Optional care: A$50 to A$200 a month, depending on the site
 - AI enquiry responder: from A$249 one-off
 - Booking & follow-up: from A$349 one-off
 - Review engine: from A$149 one-off
